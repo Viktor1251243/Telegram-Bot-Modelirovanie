@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.db
+*.bak
+tracker.heartbeat
+chart_*.png
+git
