@@ -1,0 +1,14 @@
+pyTelegramBotAPI
+psutil
+pywin32; sys_platform == "win32"
+pygetwindow
+WMI; sys_platform == "win32"
+pynput
+opencv-python
+matplotlib
+openpyxl
+mss
+Pillow
+websockets
+pyautogui
+pyperclip
